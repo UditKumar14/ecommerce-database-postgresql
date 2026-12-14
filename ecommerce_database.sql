@@ -1,11 +1,6 @@
 -- E-Commerce Database Project
 -- PostgreSQL schema and sample data (sanitized for public portfolio use)
-
---
 -- E-Commerce Database Project - PostgreSQL SQL export
---
-
-
 -- Prepared from a PostgreSQL 18.6 database export
 -- Original export generated with pg_dump 18.6
 
