@@ -1,8 +1,5 @@
 -- E-Commerce Database Project
 -- PostgreSQL schema and sample data (sanitized for public portfolio use)
--- Note: the unrelated users table has been excluded. Customer sample details
--- have been replaced with synthetic demo values. Trigger declarations are
--- omitted because the referenced function definitions were absent from export.
 
 --
 -- E-Commerce Database Project - PostgreSQL SQL export
