@@ -2,7 +2,7 @@
 
 A small relational database project that models the basic flow of an online shopping platform: customers, products, carts, orders, payments, inventory and shipments.
 
-This repository is based on the PostgreSQL database export from my first-semester MBA Business Analytics SQL project. The SQL is kept close to the original work, with sample customer contact details replaced by synthetic demo values and an unrelated `users` table removed before publication.
+This repository is based on the PostgreSQL database export from my first-semester MBA Business Analytics SQL project. 
 
 ## Database tables
 
